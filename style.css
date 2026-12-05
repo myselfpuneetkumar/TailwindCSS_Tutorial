@@ -1,4 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Moon+Dance&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
+
+
 /* @tailwind base; */
 /* @tailwind components; */
 @tailwind utilities;  
@@ -74,4 +77,5 @@
     --padding-wrapper:20px;
     --margin-c-50:10px;
     --size-custom-10:100px;
+    --font-MoonStar:"Moon Dance", "cursive";
 }
