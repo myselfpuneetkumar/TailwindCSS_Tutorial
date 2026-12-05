@@ -1,4 +1,66 @@
 @import "tailwindcss";
+/* @tailwind base; */
+/* @tailwind components; */
+@tailwind utilities;  
+
+/* @layer base{
+    h1{
+        font-size: 40px;
+    }
+    h2{
+        font-size: larger;
+
+    }
+    button{
+        background-color: yellow;
+    }
+}  */
+/* @layer used when we overlay or set the basic default css while @apply used when we directly set the default value but like in the tailwind method */
+@layer base{
+    h1{
+        @apply text-green-800;
+    }
+}
+
+/* @components used for the custom classes and also it helps when we apply the hover or focus  */
+@layer components{
+.img-gallery{
+    @apply w-80 border-4 border-blue-500 hover:border-2 hover:border-blue-200 hover:scale-110 transition duration-1000 hover:brightness-125 rounded
+}
+
+    .btn{
+        @apply border border-slate-400 rounded px-5 py-1.5 hover:bg-slate-100;
+    }
+    .btn-primary{
+        @apply bg-blue-500 rounded text-white p-2 hover:bg-blue-800;
+    }
+    .btn-success{
+        @apply bg-green-500 rounded text-white p-2 hover:bg-green-800;
+    }
+    .btn-secondary{
+        @apply bg-slate-500 rounded text-white p-2 hover:bg-slate-800;
+    }
+    .btn-danger{
+        @apply bg-red-600 rounded text-white p-2 hover:bg-red-800;
+    }
+    .btn-warning{
+        @apply bg-yellow-500 rounded text-black p-2 hover:bg-yellow-800;
+    }
+    .btn-info{
+        @apply bg-green-400 rounded text-white p-2 hover:bg-green-500;
+    }
+    .btn-light{
+        @apply bg-white rounded text-black p-2 ;
+    }
+    .btn-dark{
+        @apply bg-black rounded text-white p-2 hover:text-black;
+    }
+
+}
+
+
+
+
 @theme{
     /* default break */
     --breakpoint-sm:400px;

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" id="root">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+                <link rel="stylesheet" href="./src/output.css">
+                <script>
+                    function changeColor(){
+                        document.getElementById('root').className="dark:bg-slate-900"
+                        // alert('done')
+                    }
+                </script>
+
+</head>
+<body>
+    <div>
+    <h1>Dark mode with tailwind</h1>
+    <p>this is the code....</p>
+    </div>
+
+    <div class="bg-amber-500 size-12 dark:bg-gray-500 dark:text-white">
+hello
+    </div>
+    <button class="bg-slate-500 rounded p-2 m-2 border hover:bg-slate-100" onclick="changeColor()">Click</button>
+
+<!-- npx @tailwindcss/cli -i ./style.css -o ./src/output.css --watch -->
+</body>
+</html>
